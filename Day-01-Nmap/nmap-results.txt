@@ -1,0 +1,73 @@
+Day 01 – Nmap Network Discovery and Port Scanning
+Date: 24 December 2026
+Target: 127.0.0.1 (localhost)
+Nmap version: 7.991
+
+============================================================
+1. Service and Version Detection
+Command:
+nmap -sV -p 8000 127.0.0.1
+
+Output:
+Starting Nmap 7.991 ( https://nmap.org ) at 2026-12-24 17:57 +0530
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.00013s latency).
+
+PORT     STATE SERVICE VERSION
+8000/tcp open  http    SimpleHTTPServer 0.6 (Python 3.14.7)
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 6.26 seconds
+
+============================================================
+2. Host Discovery
+Command:
+nmap -sn 127.0.0.1
+
+Output:
+Starting Nmap 7.991 ( https://nmap.org ) at 2026-12-24 18:06 +0530
+Nmap scan report for localhost (127.0.0.1)
+Host is up.
+Nmap done: 1 IP address (1 host up) scanned in 0.00 seconds
+
+============================================================
+3. Port 8000 Scan
+Command:
+nmap -p 8000 127.0.0.1
+
+Output:
+Starting Nmap 7.991 ( https://nmap.org ) at 2026-12-24 18:08 +0530
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.00014s latency).
+
+PORT     STATE SERVICE
+8000/tcp open  http-alt
+
+Nmap done: 1 IP address (1 host up) scanned in 0.06 seconds
+
+============================================================
+4. Port 9000 Scan
+Command:
+nmap -p 9000 127.0.0.1
+
+Output:
+Starting Nmap 7.991 ( https://nmap.org ) at 2026-12-24 18:08 +0530
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.000092s latency).
+
+PORT     STATE  SERVICE
+9000/tcp closed cslistener
+
+Nmap done: 1 IP address (1 host up) scanned in 0.07 seconds
+
+============================================================
+Summary:
+- Host discovery confirmed localhost is up.
+- TCP port 8000 was open; the Python HTTP server was listening.
+- Service/version detection identified SimpleHTTPServer 0.6 (Python 3.14.7).
+- TCP port 9000 was closed; no application was listening on that port.
+- Nmap service labels such as "http-alt" and "cslistener" are service-name
+  guesses; they do not independently confirm the software running on a port.
+
+Scope:
+All scans were performed against the local loopback address 127.0.0.1.
