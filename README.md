@@ -1,2 +1,41 @@
-# Cybersecurity-Tool-Learning
-Documenting hands-on cybersecurity tool learning, practical labs, automation and security research exercises
+# Cybersecurity Tool Learning
+
+A hands-on learning repository documenting my journey toward becoming a professional **VAPT Engineer**.
+
+## Learning Focus
+- Network Reconnaissance
+- Vulnerability Assessment
+- Web Application Security
+- API Security
+- Penetration Testing
+
+## Daily Progress
+
+| Day | Topic | Tool | Status |
+|---|---|---|---|
+| 01 | Network Discovery & Port Scanning | Nmap | Completed |
+| 02 | Network Traffic Analysis | Wireshark | Upcoming |
+
+## Repository Structure
+
+```text
+Cybersecurity-Tool-Learning/
+├── README.md
+├── Day-01-Nmap/
+└── Day-02-Wireshark/
+```
+
+Each daily folder contains practical exercises, commands, observations, and evidence.
+
+## Lab Environment
+- Kali Linux
+- VMware Workstation
+- Authorized lab environments
+
+## Goal
+
+**Learn → Practice → Analyze → Document → Improve**
+
+All testing is performed in controlled environments or on systems with proper authorization.
+
+GitHub: [Henil994](https://github.com/Henil994)
