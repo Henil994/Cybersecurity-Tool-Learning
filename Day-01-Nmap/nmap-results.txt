@@ -1,0 +1,9 @@
+# Nmap 7.991 scan initiated Thu Dec 24 17:10:35 2026 as: /usr/lib/nmap/nmap --privileged -sV -p 8000 -oN /home/professor_8994/Cybersecurity-Tool-Learning/Day-01-Nmap/evidence/nmap-results.txt 127.0.0.1
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.000091s latency).
+
+PORT     STATE  SERVICE  VERSION
+8000/tcp closed http-alt
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Thu Dec 24 17:10:35 2026 -- 1 IP address (1 host up) scanned in 0.24 seconds
