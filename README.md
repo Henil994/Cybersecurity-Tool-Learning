@@ -3,6 +3,7 @@
 A hands-on learning repository documenting my journey toward becoming a professional **VAPT Engineer**.
 
 ## Learning Focus
+
 - Network Reconnaissance
 - Vulnerability Assessment
 - Web Application Security
@@ -14,7 +15,8 @@ A hands-on learning repository documenting my journey toward becoming a professi
 | Day | Topic | Tool | Status |
 |---|---|---|---|
 | 01 | Network Discovery & Port Scanning | Nmap | Completed |
-| 02 | Network Traffic Analysis | Wireshark | Upcoming |
+| 02 | Network Traffic Analysis | Wireshark | Completed |
+| 03 | Command-Line Packet Analysis | tcpdump | Upcoming |
 
 ## Repository Structure
 
@@ -28,6 +30,7 @@ Cybersecurity-Tool-Learning/
 Each daily folder contains practical exercises, commands, observations, and evidence.
 
 ## Lab Environment
+
 - Kali Linux
 - VMware Workstation
 - Authorized lab environments
