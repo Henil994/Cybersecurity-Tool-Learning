@@ -16,7 +16,8 @@ A hands-on learning repository documenting my journey toward becoming a professi
 |---|---|---|---|
 | 01 | Network Discovery & Port Scanning | Nmap | Completed |
 | 02 | Network Traffic Analysis | Wireshark | Completed |
-| 03 | Command-Line Packet Analysis | tcpdump | Upcoming |
+| 03 | Command-Line Packet Analysis | tcpdump | Completed |
+| 04 | Network Connection & Service Testing | 	Netcat | Upcoming |
 
 ## Repository Structure
 
