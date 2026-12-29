@@ -17,7 +17,8 @@ A hands-on learning repository documenting my journey toward becoming a professi
 | 01 | Network Discovery & Port Scanning | Nmap | Completed |
 | 02 | Network Traffic Analysis | Wireshark | Completed |
 | 03 | Command-Line Packet Analysis | tcpdump | Completed |
-| 04 | Network Connection & Service Testing | 	Netcat | Upcoming |
+| 04 | Network Connection & Service Testing | 	Netcat | Completed |
+| 05 | Web Server Security Scanning |  Nikto | Upcoming |
 
 ## Repository Structure
 
@@ -26,7 +27,9 @@ Cybersecurity-Tool-Learning/
 ├── README.md
 ├── Day-01-Nmap/
 ├── Day-02-Wireshark/
-└── Day-03-tcpdump/
+├── Day-03-tcpdump/
+└── Day-04-netcat/
+
 
 ```
 
