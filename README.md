@@ -18,7 +18,8 @@ A hands-on learning repository documenting my journey toward becoming a professi
 | 02 | Network Traffic Analysis | Wireshark | Completed |
 | 03 | Command-Line Packet Analysis | tcpdump | Completed |
 | 04 | Network Connection & Service Testing | 	Netcat | Completed |
-| 05 | Web Server Security Scanning |  Nikto | Upcoming |
+| 05 | Web Server Security Scanning |  Nikto | Completed |
+| 06 | Web Content Discovery |  Gobuster | Upcoming |
 
 ## Repository Structure
 
@@ -28,8 +29,8 @@ Cybersecurity-Tool-Learning/
 ├── Day-01-Nmap/
 ├── Day-02-Wireshark/
 ├── Day-03-tcpdump/
-└── Day-04-netcat/
-
+├── Day-04-netcat/
+└── Day-05-nikto/
 
 ```
 
