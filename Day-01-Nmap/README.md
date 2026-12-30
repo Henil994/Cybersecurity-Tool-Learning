@@ -1,11 +1,5 @@
 # Day 01 – Nmap Network Discovery and Port Scanning Lab
 
-**Date:** 24 December 2026  
-**Category:** Network Reconnaissance  
-**Tool:** Nmap  
-**Platform:** Kali Linux  
-**Status:** Completed
-
 ---
 
 ## 1. Objective
