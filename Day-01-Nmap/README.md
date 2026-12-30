@@ -1,6 +1,5 @@
 # Day 01 – Nmap Network Discovery and Port Scanning Lab
 
----
 
 ## 1. Objective
 
