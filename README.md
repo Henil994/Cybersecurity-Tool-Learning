@@ -20,7 +20,8 @@ A hands-on learning repository documenting my journey toward becoming a professi
 | 04 | Network Connection & Service Testing | 	Netcat | Completed |
 | 05 | Web Server Security Scanning |  Nikto | Completed |
 | 06 | Web Content Discovery |  Gobuster | Completed |
-| 07 | Web Application Security Testing |  Burp Suite | Upcoming |
+| 07 | Web Application Security Testing |  Burp Suite | Completed |
+| 08 |  Web Application Vulnerability Scanning |  OWASP ZAP | Upcoming |
 
 
 ## Repository Structure
@@ -33,7 +34,8 @@ Cybersecurity-Tool-Learning/
 ├── Day-03-tcpdump/
 ├── Day-04-netcat/
 ├── Day-05-nikto/
-└── Day-06-gobuster/
+├── Day-06-gobuster/
+└── Day-07-burp suite/
 
 ```
 
