@@ -32,10 +32,10 @@ Cybersecurity-Tool-Learning/
 ├── Day-01-Nmap/
 ├── Day-02-Wireshark/
 ├── Day-03-tcpdump/
-├── Day-04-netcat/
-├── Day-05-nikto/
-├── Day-06-gobuster/
-└── Day-07-burp suite/
+├── Day-04-Netcat/
+├── Day-05-Nikto/
+├── Day-06-Gobuster/
+└── Day-07-Burp-Suite/
 
 ```
 
